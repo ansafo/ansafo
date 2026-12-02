@@ -1,27 +1,19 @@
 # Anastasiia Safonova, PhD
 
-**AI Researcher · Deep Learning · Earth Observation · Environmental AI**
+MSCA COFUND AIRA Postdoctoral Fellow in Artificial Intelligence
 
-MSCA COFUND AIRA Postdoctoral Fellow in Artificial Intelligence  
 Department of Information and Communications Engineering · Universitat Autònoma de Barcelona (UAB)
 
-My research focuses on machine learning and computer vision for Earth observation and environmental applications, with particular interest in data-efficient learning, remote sensing, and UAV imagery.
+I work on data-efficient AI for Earth observation and environmental applications, with a focus on learning from limited, heterogeneous, and multimodal data.
 
 ---
 
-## Research Areas
+## Research Expertise
 
-`Deep Learning` · `Computer Vision` · `Self-Supervised Learning`  
-`Foundation Models` · `Data-Efficient AI` · `Remote Sensing`  
-`Earth Observation` · `UAV Imagery` · `Environmental AI`
-
----
-
-## Methods & Tools
-
-`Python` · `PyTorch` · `Deep Learning` · `Self-Supervised Learning`  
-`CNN` · `YOLO` · `Mask R-CNN` · `Object Detection` · `Instance Segmentation`  
-`Remote Sensing` · `UAV` · `SAR / PS-InSAR` · `Geospatial Analysis`
+**Data-Efficient Learning:** `Self-Supervised Learning` · `Few-Shot Learning` · `Limited-Annotation Learning`  
+**Representation Learning:** `Foundation Models` · ` Multimodal Learning` · ` Vision-Language Models`  
+**Generalisation:** `Domain Adaptation` · `Domain Generalisation`  
+**Earth Observation:** `Remote Sensing` · `UAV Imagery` · `Multisensor Data` · `SAR/PS-InSAR`
 
 ---
 
