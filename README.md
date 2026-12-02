@@ -17,15 +17,6 @@ My research focuses on machine learning and computer vision for Earth observatio
 
 ---
 
-## Code & Research Software
-
-[**AI_InSAR**](https://github.com/ansafo/AI_InSAR) — Deep learning for PS-InSAR data  
-[**DamagedFirTreesCNN**](https://github.com/ansafo/DamagedFirTreesCNN) — UAV-based forest damage detection  
-[**InstanceSegmentationOliveTrees**](https://github.com/ansafo/InstanceSegmentationOliveTrees) — Instance segmentation of olive trees  
-[**AgML**](https://github.com/ansafo/AgML) — Machine learning for agricultural applications
-
----
-
 ## Methods & Tools
 
 `Python` · `PyTorch` · `Deep Learning` · `Self-Supervised Learning`  
